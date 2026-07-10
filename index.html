@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayat SalahEl-din — Software Engineer</title>
+<meta name="description" content="Portfolio of Ayat Salah El-din, Software Engineer — mobile, web, embedded systems & AI.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- scroll progress trace -->
+<div class="trace-progress"><i id="scrollBar"></i></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="container">
+    <a href="#home" class="brand"><span class="dot"></span>
+      <span class="en">Ayat Salah El-din</span>
+      <span class="ar">آيات صلاح الدين</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#about"><span class="en">About</span><span class="ar">نبذة</span></a>
+      <a href="#education"><span class="en">Education</span><span class="ar">التعليم</span></a>
+      <a href="#skills"><span class="en">Skills</span><span class="ar">المهارات</span></a>
+      <a href="#experience"><span class="en">Experience</span><span class="ar">الخبرات</span></a>
+      <a href="#projects"><span class="en">Projects</span><span class="ar">المشاريع</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+    </nav>
+
+    <div class="nav-tools">
+      <button class="lang-btn" id="langToggle" aria-label="Toggle language">EN / AR</button>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+        <svg id="iconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+      </button>
+      <button class="icon-btn burger" id="burgerBtn" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about"><span class="en">About</span><span class="ar">نبذة</span></a>
+  <a href="#education"><span class="en">Education</span><span class="ar">التعليم</span></a>
+  <a href="#skills"><span class="en">Skills</span><span class="ar">المهارات</span></a>
+  <a href="#experience"><span class="en">Experience</span><span class="ar">الخبرات</span></a>
+  <a href="#projects"><span class="en">Projects</span><span class="ar">المشاريع</span></a>
+  <a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero container" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow">
+      <span class="en">Software Engineer · Alexandria, Egypt</span>
+      <span class="ar">مهندسة برمجيات · الإسكندرية، مصر</span>
+    </div>
+    <h1>
+      <span class="en">I turn ideas into software that <em>works, connects, and helps.</em></span>
+      <span class="ar">أحوّل الأفكار إلى برمجيات <em>تعمل، تتصل، وتفيد الناس.</em></span>
+    </h1>
+    <p class="lead">
+      <span class="en">Computer Science graduate building across mobile, web, desktop, embedded systems and AI — with lots of technologies!</span>
+      <span class="ar">خريجة علوم حاسب أبني حلولاً متكاملة عبر الموبايل والويب وسطح المكتب والأنظمة المدمجة والذكاء الاصطناعي — باستخدام العديد من التقنيات!</span>
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">
+        <span class="en">View my work</span><span class="ar">شاهد أعمالي</span>
+      </a>
+      <a href="#contact" class="btn btn-ghost">
+        <span class="en">Get in touch</span><span class="ar">تواصل معي</span>
+      </a>
+    </div>
+    <div class="hero-meta">
+  <div>
+    <strong>3.92</strong>
+    <span class="en">GPA</span>
+    <span class="ar">المعدل التراكمي</span>
+  </div>
+  <div>
+    <strong>
+      <span class="en">Lots of</span>
+      <span class="ar">العديد من</span>
+    </strong>
+    <span class="en">Shipped projects</span>
+    <span class="ar">المشاريع المنجزة</span>
+  </div>
+  <div>
+    <strong>2026</strong>
+    <span class="en">Graduated</span>
+    <span class="ar">سنة التخرج</span>
+  </div>
+</div>
+  </div>
+  <div class="hero-art">
+    <div class="hero-photo-wrap">
+      <!-- SWAP IMAGE: replace images/hero.jpg with your own photo, same filename -->
+      <img src="images/hero.jpg" alt="Ayat SalahEl-din">
+      <div class="chip-float">
+        <span class="pulse"></span>
+        <span class="en">Open to new opportunities</span>
+        <span class="ar">متاحة لفرص عمل جديدة</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="trace container" viewBox="0 0 1160 46" preserveAspectRatio="none">
+  <path d="M0 23 H460 Q480 23 480 3 H680 Q700 3 700 23 H1160" />
+  <circle cx="480" cy="13" r="4"/><circle cx="700" cy="13" r="4"/>
+</svg>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-photo">
+        <!-- SWAP IMAGE: images/about.jpg -->
+        <img src="images/education.jpg" alt="Ayat working">
+      </div>
+      <div class="about-text">
+        <div class="eyebrow"><span class="en">About me</span><span class="ar">نبذة عني</span></div>
+        <h2 style="font-family:var(--font-display);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:600;margin:0 0 20px;">
+          <span class="en">Software engineer, problem solver, lifelong learner.</span>
+          <span class="ar">مهندسة برمجيات، محبة لحل المشكلات، ومتعلمة دائمة.</span>
+        </h2>
+        <p>
+          <span class="en">I'm a Computer Science graduate who loves turning ideas into functional, user-friendly applications — passionate about building technology that solves real-world problems. My experience spans mobile, web, desktop, AI-powered, and embedded systems.</span>
+          <span class="ar">أنا خريجة علوم حاسب أحب تحويل الأفكار إلى تطبيقات عملية وسهلة الاستخدام، وشغوفة ببناء تقنيات تحل مشكلات حقيقية. تمتد خبرتي عبر تطبيقات الموبايل والويب وسطح المكتب والأنظمة المعتمدة على الذكاء الاصطناعي والأنظمة المدمجة.</span>
+        </p>
+        <p>
+          <span class="en">What drew me to programming is the ability to create something that actually helps people — a smart app, a connected system, or a simulation that solves a real challenge. I enjoy clean design, scalable solutions, and exploring new technologies that keep my work fresh.</span>
+          <span class="ar">ما جذبني للبرمجة هو القدرة على صنع شيء يساعد الناس فعلاً — سواء تطبيق ذكي أو نظام متصل أو محاكاة تحل تحدياً حقيقياً. أستمتع بالتصميم النظيف والحلول القابلة للتوسع واستكشاف تقنيات جديدة تبقي عملي مبتكراً.</span>
+        </p>
+        <p>
+          <span class="en">Alongside development, I've led student tech teams, managed projects, and delivered impactful presentations — always looking to learn, innovate, and grow as an engineer.</span>
+          <span class="ar">إلى جانب التطوير، قدت فرق تقنية طلابية وأدرت مشاريع وقدمت عروضاً مؤثرة — وأسعى دائماً للتعلم والابتكار والنمو كمهندسة.</span>
+        </p>
+        <div class="stack-row">
+          <span class="stack-pill">Flutter</span><span class="stack-pill">Firebase</span>
+          <span class="stack-pill">Flask</span><span class="stack-pill">FastAPI</span>
+          <span class="stack-pill">.NET</span><span class="stack-pill">Angular</span>
+          <span class="stack-pill">Node.js</span><span class="stack-pill">Docker</span>
+          <span class="stack-pill">Raspberry Pi OS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section section-soft" id="education">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow"><span class="en">Education</span><span class="ar">التعليم</span></div>
+      <!-- تم تعديل اسم الكلية هنا -->
+      <h2><span class="en">Faculty of Computer Science & Artificial Intelligence</span><span class="ar">كلية علوم الحاسبات والذكاء الاصطناعي</span></h2>
+    </div>
+    <div class="edu-card">
+      <!-- تمت إزالة ديف الصورة (edu-photo) من هنا -->
+      <div class="edu-body">
+        <span class="gpa">GPA 3.92 / 4.0</span>
+        <h3><span class="en">Bachelor's in Computer Science and Artificial Intelligence</span><span class="ar">بكالوريوس علوم الحاسب والذكاء الاصطناعي</span></h3>
+        <div class="school"><span class="en">Pharos University in Alexandria · 2022 – 2026</span><span class="ar">جامعة فاروس بالإسكندرية · 2022 – 2026</span></div>
+        <p style="color:var(--ink-soft);margin:0;">
+          <span class="en">Major: Computer Science. </span>
+          <span class="ar">التخصص: علوم الحاسب.</span>
+        </p>
+        <p style="color:var(--ink-soft);margin:0;"></p>
+          <span class="en">Coursework spanning algorithms, AI, systems and software engineering.</span>
+          <span class="ar"> مقررات تشمل الخوارزميات والذكاء الاصطناعي والأنظمة وهندسة البرمجيات.</span>
+        </p>
+        <div class="course-list">
+          <span class="en">Algorithm Design</span><span class="en">Machine Learning</span><span class="en">Web Programming</span>
+          <span class="en">Computer Graphics</span><span class="en">Computer Networks</span><span class="en">System Simulation</span>
+          <span class="en">Internet of Things</span><span class="en">Operating Systems</span><span class="en">Distributed &amp; Cloud Computing</span>
+          <span class="en">Bioinformatics</span><span class="en">Compiler Theory</span><span class="en">Embedded Systems</span><span class="en">Software QA &amp; Testing</span>
+          <span class="ar">تصميم الخوارزميات</span><span class="ar">تعلم الآلة</span><span class="ar">برمجة الويب</span>
+          <span class="ar">الرسوميات الحاسوبية</span><span class="ar">شبكات الحاسب</span><span class="ar">محاكاة النظم</span>
+          <span class="ar">إنترنت الأشياء</span><span class="ar">أنظمة التشغيل</span><span class="ar">الحوسبة السحابية والموزعة</span>
+          <span class="ar">المعلوماتية الحيوية</span><span class="ar">نظرية المترجمات</span><span class="ar">الأنظمة المدمجة</span><span class="ar">ضمان جودة البرمجيات</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow"><span class="en">Skills</span><span class="ar">المهارات</span></div>
+      <h2><span class="en">Technical toolbox</span><span class="ar">الأدوات التقنية</span></h2>
+      <p><span class="en">Languages, frameworks and platforms I build with, from firmware to front end.</span>
+         <span class="ar">اللغات وأطر العمل والمنصات التي أستخدمها، من البرمجيات المدمجة إلى الواجهات.</span></p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+          <span class="en">Programming Languages</span><span class="ar">لغات البرمجة</span></h4>
+        <div class="pill-row"><span>Dart</span><span>Python</span><span>Java</span><span>C#</span><span>JavaScript</span><span>C++</span><span>C</span></div>
+      </div>
+      <div class="skill-card">
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>
+          <span class="en">Frameworks &amp; Technologies</span><span class="ar">أطر العمل والتقنيات</span></h4>
+        <div class="pill-row"><span>Flutter</span><span>.NET</span><span>PHP</span><span>Flask</span><span>Bootstrap</span><span>Angular</span><span>Node.js</span><span>Tkinter</span></div>
+      </div>
+      <div class="skill-card">
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/></svg>
+          <span class="en">Databases</span><span class="ar">قواعد البيانات</span></h4>
+        <div class="pill-row"><span>MySQL</span><span>Firebase</span><span>MongoDB</span><span>Microsoft SQL Server</span></div>
+      </div>
+      <div class="skill-card">
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1z"/></svg>
+          <span class="en">Embedded Systems &amp; Hardware</span><span class="ar">الأنظمة المدمجة والعتاد</span></h4>
+        <div class="pill-row"><span>AVR Microcontrollers</span><span>Raspberry Pi OS</span><span>Embedded C</span><span>Sensor Integration</span><span>IoT Prototyping</span></div>
+      </div>
+      <div class="skill-card" style="grid-column: span 2;">
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+          <span class="en">Other Tools &amp; Platforms</span><span class="ar">أدوات ومنصات أخرى</span></h4>
+        <div class="pill-row"><span>Linux</span><span>Docker</span><span>Git</span><span>Truffle</span><span>Firebase Console</span><span>Postman</span><span>Power BI</span><span>CISCO Packet Tracer</span><span>Wireshark</span></div>
+      </div>
+    </div>
+
+    <div class="section-head" style="margin-top:60px;">
+      <div class="eyebrow"><span class="en">Personal Skills</span><span class="ar">المهارات الشخصية</span></div>
+      <h2><span class="en">Beyond the code</span><span class="ar">أبعد من الكود</span></h2>
+    </div>
+    <div class="personal-grid">
+      <div class="personal-card"><span class="en">Problem Solving &amp; Critical Thinking</span><span class="ar">حل المشكلات والتفكير النقدي</span></div>
+      <div class="personal-card"><span class="en">Team Leadership &amp; Project Management</span><span class="ar">قيادة الفريق وإدارة المشاريع</span></div>
+      <div class="personal-card"><span class="en">Adaptability &amp; Fast Learning</span><span class="ar">التكيف والتعلم السريع</span></div>
+      <div class="personal-card"><span class="en">Communication Skills</span><span class="ar">مهارات التواصل</span></div>
+      <div class="personal-card"><span class="en">Teamwork &amp; Collaboration</span><span class="ar">العمل الجماعي والتعاون</span></div>
+      <div class="personal-card"><span class="en">Public Speaking</span><span class="ar">التحدث أمام الجمهور</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section section-soft" id="experience">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow"><span class="en">Experience</span><span class="ar">الخبرات</span></div>
+      <h2><span class="en">Training &amp; leadership</span><span class="ar">التدريب والقيادة</span></h2>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="date">Jul 2025 – Oct 2025</div>
+        <h4><span class="en">Embedded Systems Engineer</span><span class="ar">مهندسة أنظمة مدمجة</span></h4>
+        <div class="org">Arabian Academy</div>
+        <p><span class="en">Gained hands-on experience in embedded systems, working with microcontrollers and hardware-software integration.</span>
+           <span class="ar">اكتسبت خبرة عملية في الأنظمة المدمجة، والعمل مع المتحكمات الدقيقة وتكامل العتاد مع البرمجيات.</span></p>
+      </div>
+      <div class="tl-item">
+        <div class="date">Aug 2025 – Sep 2025</div>
+        <h4><span class="en">MEAN Stack Developer</span><span class="ar">مطورة MEAN Stack</span></h4>
+        <div class="org">NTI — National Telecommunication Institute</div>
+        <p><span class="en">Learned the MEAN stack (MongoDB, Express.js, Angular, Node.js) to build dynamic, scalable web applications.</span>
+           <span class="ar">تعلمت حزمة MEAN (MongoDB وExpress.js وAngular وNode.js) لبناء تطبيقات ويب ديناميكية وقابلة للتوسع.</span></p>
+      </div>
+      <div class="tl-item">
+        <div class="date">Jul 2024 – Sep 2024</div>
+        <h4><span class="en">Flutter Developer</span><span class="ar">مطورة Flutter</span></h4>
+        <div class="org">Route</div>
+        <p><span class="en">Built cross-platform mobile apps using Flutter and Dart. Experienced with Firebase for authentication, state management and API integration.</span>
+           <span class="ar">بنيت تطبيقات موبايل متعددة المنصات باستخدام Flutter وDart، مع خبرة في Firebase للمصادقة وإدارة الحالة وربط الـ API.</span></p>
+      </div>
+      <div class="tl-item">
+        <div class="date">Aug 2023 – Sep 2023</div>
+        <h4><span class="en">Desktop Application Developer (.NET)</span><span class="ar">مطورة تطبيقات سطح مكتب (NET.)</span></h4>
+        <div class="org">ITI — Information Technology Institute</div>
+        <p><span class="en">Learned and developed desktop apps using C# and .NET, with Microsoft SQL Server for database management.</span>
+           <span class="ar">تعلمت وطورت تطبيقات سطح مكتب باستخدام C# وNET. مع Microsoft SQL Server لإدارة قواعد البيانات.</span></p>
+      </div>
+      <div class="tl-item">
+        <div class="date">Jan 2025 – Dec 2025</div>
+        <h4><span class="en">Head of Web Committee</span><span class="ar">رئيسة لجنة الويب</span></h4>
+        <div class="org">IEEE PUA Student Branch</div>
+        <p><span class="en">Led the Web Committee in developing the official IEEE PUA Student Branch website using Flutter and Firebase. Managed team tasks and GitHub workflows, delivered Full-Stack workshops, and collaborated across committees.</span>
+           <span class="ar">قدت لجنة الويب في تطوير الموقع الرسمي لفرع IEEE بجامعة فاروس باستخدام Flutter وFirebase، وأدرت مهام الفريق وسير عمل GitHub، وقدمت ورش عمل Full-Stack، وتعاونت مع لجان أخرى.</span></p>
+        <div class="tl-photos">
+        
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow"><span class="en">Services</span><span class="ar">الخدمات</span></div>
+      <h2><span class="en">What I can build for you</span><span class="ar">ما يمكنني بناؤه لك</span></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-media"><img src="images/service-mobile1.png" alt="Mobile app development"></div>
+        <div class="service-body">
+          <h4><span class="en">Mobile App Development</span><span class="ar">تطوير تطبيقات الموبايل</span></h4>
+          <p><span class="en">Cross-platform Flutter apps with clean UI and real backend integration.</span><span class="ar">تطبيقات Flutter متعددة المنصات بواجهة نظيفة وربط حقيقي مع الخوادم.</span></p>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-media"><img src="images/webs.png" alt="Full-stack web development"></div>
+        <div class="service-body">
+          <h4><span class="en">Full-Stack Web Development</span><span class="ar">تطوير الويب المتكامل</span></h4>
+          <p><span class="en">Dynamic, responsive websites with real-time data and admin dashboards.</span><span class="ar">مواقع ديناميكية متجاوبة مع بيانات لحظية ولوحات تحكم إدارية.</span></p>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-media"><img src="images/service-embedded.jpg" alt="Embedded systems and IoT"></div>
+        <div class="service-body">
+          <h4><span class="en">Embedded Systems &amp; IoT</span><span class="ar">الأنظمة المدمجة وإنترنت الأشياء</span></h4>
+          <p><span class="en">Microcontroller programming, sensor integration, and connected prototypes.</span><span class="ar">برمجة المتحكمات الدقيقة وتكامل الحساسات ونماذج متصلة أولية.</span></p>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-media"><img src="images/service-hardware.jpg" alt="Hardware software integration"></div>
+        <div class="service-body">
+          <h4><span class="en">Hardware–Software Integration</span><span class="ar">تكامل العتاد مع البرمجيات</span></h4>
+          <p><span class="en">Bridging physical devices with software for real-time interaction.</span><span class="ar">ربط الأجهزة الفعلية بالبرمجيات لتفاعل لحظي.</span></p>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-media"><img src="images/service-custom.jpg" alt="Custom software solutions"></div>
+        <div class="service-body">
+          <h4><span class="en">Custom Software Solutions</span><span class="ar">حلول برمجية مخصصة</span></h4>
+          <p><span class="en">Tailored tools that fit your workflow, from desktop to cloud.</span><span class="ar">أدوات مصممة خصيصاً تناسب سير عملك، من سطح المكتب إلى السحابة.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section section-soft" id="projects">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow"><span class="en">Projects</span><span class="ar">المشاريع</span></div>
+      <h2><span class="en">Selected work</span><span class="ar">أبرز الأعمال</span></h2>
+    </div>
+
+    <div id="projectModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        
+        <div class="modal-carousel">
+          <button id="prevBtn" class="carousel-btn prev-btn">&#10094;</button>
+          <img id="carouselImg" src="" alt="Project Image">
+          <button id="nextBtn" class="carousel-btn next-btn">&#10095;</button>
+        </div>
+        
+        <div class="modal-body">
+          <h3 id="modalTitle"></h3>
+          <div id="modalBadges"></div>
+          <div id="modalDescription" class="modal-desc-content"></div>
+          <div class="tag-row" id="modalTags" style="margin-bottom: 20px;"></div>
+          <div class="modal-links-container" id="modalLinks"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="projects-list">
+      
+      <div class="project-card-v" onclick="openModal(this)">
+        <div class="card-thumb">
+          <img src="images/Poster.png" alt="Vision Mate hardware">
+        </div>
+        <div class="card-summary">
+          <h3><span class="en">Vision Mate — Guided Vision Glasses</span><span class="ar">Vision Mate — نظارات الرؤية الموجهة</span></h3>
+          <p class="brief">
+            <span class="en">AI-powered smart glasses for visually impaired users, enabling real-time indoor navigation and scene understanding.</span>
+            <span class="ar">نظارات ذكية مدعومة بالذكاء الاصطناعي لمساعدة ضعاف البصر، توفر ملاحة داخلية لحظية وفهم للمشهد.</span>
+          </p>
+          <div class="tag-row">
+            <span>Flutter</span><span>Python</span><span>Raspberry Pi 5</span><span>YOLOv8</span><span>OpenCV</span><span>FastAPI</span><span>A* Algorithm</span><span>Whisper</span><span>BLIP</span><span>ElevenLabs</span>
+          </div>
+          <button class="view-btn" style="margin-top: 15px;"><span class="en">View Details</span><span class="ar">عرض التفاصيل</span></button>
+        </div>
+        
+        <div class="hidden-data" style="display:none;">
+          <div class="d-images">images/Poster.png,images/vm-app1.jpg,images/vm-app2.jpg,images/vm-app3.jpg,images/vm-app4.jpg,images/vm-terminal.jpg,images/vm-hardware.jpg</div>
+          <div class="d-badges">
+            <span class="badge">
+              <span class="en">Graduation Project · Grade A (100%)</span>
+              <span class="ar">مشروع التخرج · تقدير امتياز (100%)</span>
+            </span>
+          </div>
+          <div class="d-desc">
+            <ul>
+              <li>
+                <span class="en">Engineered AI-powered smart glasses for visually impaired users, enabling real-time indoor navigation using ArUco markers, IMU sensor fusion, and the A* algorithm, alongside a Flutter caregiver application for map creation and device setup.</span>
+                <span class="ar">تصميم وبرمجة نظارات ذكية مدعومة بالذكاء الاصطناعي لضعاف البصر، توفر ملاحة داخلية لحظية باستخدام علامات ArUco، ودمج بيانات مستشعر IMU وخوارزمية A*، إلى جانب تطبيق Flutter لمقدم الرعاية لإنشاء الخرائط وإعداد الجهاز.</span>
+              </li>
+              <li>
+                <span class="en">Integrated context-aware AI using YOLOv8 and BLIP for scene captioning, danger filtering, and scene change detection, delivering adaptive hands-free audio guidance through Whisper and ElevenLabs with distinct voice profiles for normal and critical situations.</span>
+                <span class="ar">دمج ذكاء اصطناعي مدرك للسياق باستخدام YOLOv8 وBLIP لوصف المشهد وتصفية الأخطار، مع توفير إرشاد صوتي متكيف عبر Whisper وElevenLabs بملفات صوتية مميزة للحالات العادية والحرجة.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="d-tags">
+            <span>Flutter</span><span>Python</span><span>Raspberry Pi 5</span><span>YOLOv8</span><span>OpenCV</span><span>FastAPI</span><span>A* Algorithm</span><span>Whisper</span><span>BLIP</span><span>ElevenLabs</span>
+          </div>
+          <div class="d-links"></div>
+        </div>
+      </div>
+
+      <div class="project-card-v" onclick="openModal(this)">
+        <div class="card-thumb">
+          <img src="images/ieee-web1.jpg" alt="IEEE PUA site">
+        </div>
+        <div class="card-summary">
+          <h3><span class="en">IEEE PUA Student Branch Website</span><span class="ar">موقع فرع طلبة IEEE PUA</span></h3>
+          <p class="brief">
+            <span class="en">Developed the official student branch website with a dynamic admin panel and Firestore-powered real-time updates.</span>
+            <span class="ar">تطوير الموقع الرسمي لفرع الطلبة مع لوحة تحكم ديناميكية وتحديثات لحظية عبر Firestore.</span>
+          </p>
+          <div class="tag-row">
+            <span>Flutter</span><span>Firebase</span><span>Firestore</span><span>Responsive Design</span>
+          </div>
+          <button class="view-btn" style="margin-top: 15px;"><span class="en">View Details</span><span class="ar">عرض التفاصيل</span></button>
+        </div>
+        <div class="hidden-data" style="display:none;">
+          <div class="d-images">images/ieee-web1.jpg,images/ieee-web2.jpg,images/ieee-web3.jpg</div>
+          <div class="d-badges"></div>
+          <div class="d-desc">
+            <p>
+              <span class="en">Built the official IEEE PUA student branch website with an admin panel for managing members, announcements, events, and projects. Features include dynamic content, responsive layout, and real-time updates via Firebase.</span>
+              <span class="ar">بناء الموقع الرسمي لفرع طلبة IEEE PUA بلوحة تحكم لإدارة الأعضاء، الإعلانات، الفعاليات والمشاريع. يتميز بمحتوى ديناميكي وتصميم متجاوب وتحديثات لحظية عبر Firebase.</span>
+            </p>
+          </div>
+          <div class="d-tags"><span>Flutter</span><span>Firebase</span><span>Firestore</span><span>Responsive Design</span></div>
+          <div class="d-links">
+            <a class="gh-link" href="https://github.com/AyatSalahEl-din/IEEE_Website" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.38 6.84 9.74.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.32.1-2.75 0 0 .84-.28 2.75 1.05a9.29 9.29 0 015 0c1.9-1.33 2.75-1.05 2.75-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.8-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+              <span class="en">GitHub</span><span class="ar">GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card-v" onclick="openModal(this)">
+        <div class="card-thumb">
+          <img src="images/eposter1.png" alt="E-Commerce App">
+        </div>
+        <div class="card-summary">
+          <h3><span class="en">E-Commerce App</span><span class="ar">تطبيق المتجر الإلكتروني</span></h3>
+          <p class="brief">
+            <span class="en">Built an e-commerce app with product browsing, cart management, Firebase Authentication, and REST API integration.</span>
+            <span class="ar">بناء تطبيق متجر إلكتروني يتيح تصفح المنتجات وإدارة السلة ومصادقة Firebase وربط REST API.</span>
+          </p>
+          <div class="tag-row">
+            <span>Flutter</span><span>Dart</span><span>API</span><span>Firebase</span><span>Shared Preferences</span><span>Responsive Design</span><span>Bloc</span><span>Cubit</span>
+          </div>
+          <button class="view-btn" style="margin-top: 15px;"><span class="en">View Details</span><span class="ar">عرض التفاصيل</span></button>
+        </div>
+        <div class="hidden-data" style="display:none;">
+          <div class="d-images">images/ecommerce-2.jpg,images/ecommerce-1.jpg,images/ecommerce-3.jpg,images/ecommerce-4.jpg</div>
+          <div class="d-badges"></div>
+          <div class="d-desc">
+            <p>
+              <span class="en">Developed a shopping app with product browsing, cart management, and Firebase authentication and API-powered product listings.</span>
+              <span class="ar">تطوير تطبيق تسوق يتيح تصفح المنتجات، إدارة السلة، مصادقة Firebase، وعرض منتجات مدعوم بـ API.</span>
+            </p>
+          </div>
+          <div class="d-tags"><span>Flutter</span><span>Dart</span><span>API</span><span>Firebase</span><span>Shared Preferences</span><span>Responsive Design</span><span>Bloc</span><span>Cubit</span></div>
+          <div class="d-links">
+            <a class="gh-link" href="https://github.com/AyatSalahEl-din/e_commerce" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.38 6.84 9.74.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.32.1-2.75 0 0 .84-.28 2.75 1.05a9.29 9.29 0 015 0c1.9-1.33 2.75-1.05 2.75-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.8-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+              <span class="en">GitHub</span><span class="ar">GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card-v" onclick="openModal(this)">
+        <div class="card-thumb">
+          <img src="images/mposter.png" alt="Movie App">
+        </div>
+        <div class="card-summary">
+          <h3><span class="en">Movie App</span><span class="ar">تطبيق الأفلام</span></h3>
+          <p class="brief">
+            <span class="en">Developed a movie discovery app with categorized listings, search, Firebase Authentication, and real-time API integration.</span>
+            <span class="ar">تطوير تطبيق لاستكشاف الأفلام بتصنيفات متعددة وبحث ومصادقة Firebase وربط لحظي للـ API.</span>
+          </p>
+          <div class="tag-row">
+            <span>Flutter</span><span>Dart</span><span>API</span><span>Firebase</span><span>Shared Preferences</span><span>Responsive Design</span><span>Bloc</span><span>Cubit</span>
+          </div>
+          <button class="view-btn" style="margin-top: 15px;"><span class="en">View Details</span><span class="ar">عرض التفاصيل</span></button>
+        </div>
+        <div class="hidden-data" style="display:none;">
+          <div class="d-images">images/movie-2.jpg,images/movie-3.jpg,images/movie-4.jpg,images/movie-1.jpg</div>
+          <div class="d-badges"></div>
+          <div class="d-desc">
+            <p>
+              <span class="en">Created a movie discovery app with categorized listings, search functionality, and user authentication via Firebase and API for real-time movie data.</span>
+              <span class="ar">إنشاء تطبيق لاستكشاف الأفلام بقوائم مصنفة وميزة البحث ومصادقة المستخدم عبر Firebase وAPI لبيانات الأفلام اللحظية.</span>
+            </p>
+          </div>
+          <div class="d-tags"><span>Flutter</span><span>Dart</span><span>API</span><span>Firebase</span><span>Shared Preferences</span><span>Responsive Design</span><span>Bloc</span><span>Cubit</span></div>
+          <div class="d-links">
+            <a class="gh-link" href="https://github.com/Nadie1411/movie_app" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.38 6.84 9.74.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.32.1-2.75 0 0 .84-.28 2.75 1.05a9.29 9.29 0 015 0c1.9-1.33 2.75-1.05 2.75-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.8-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+              <span class="en">GitHub</span><span class="ar">GitHub</span>
+            </a>
+          </div>
+          
+        </div>
+      </div>
+
+      <div class="project-card-v" onclick="openModal(this)">
+        <div class="card-thumb">
+          <img src="images/nasa-1.jpg" alt="NASA Explorer">
+        </div>
+        <div class="card-summary">
+          <h3><span class="en">NASA Explorer Website</span><span class="ar">موقع استكشاف ناسا</span></h3>
+          <p class="brief">
+            <span class="en">A space exploration website to browse Astronomy Pictures of the Day, view Mars Rover Photos, track Near-Earth Objects, and explore real-time EPIC Earth Images.</span>
+            <span class="ar">موقع لاستكشاف الفضاء لتصفح صورة اليوم الفلكية، عرض صور مركبة المريخ، وتتبع الأجسام القريبة من الأرض.</span>
+          </p>
+          <div class="tag-row">
+            <span>NASA Open API</span><span>JavaScript</span><span>Web Development</span>
+          </div>
+          <button class="view-btn" style="margin-top: 15px;"><span class="en">View Details</span><span class="ar">عرض التفاصيل</span></button>
+        </div>
+        <div class="hidden-data" style="display:none;">
+          <div class="d-images">images/nasa-1.jpg,images/nasa-2.jpg</div>
+          <div class="d-badges"></div>
+          <div class="d-desc">
+            <p>
+              <span class="en">A space exploration website to browse Astronomy Pictures of the Day, view Mars Rover Photos, track Near-Earth Objects, and explore real-time EPIC Earth Images from space.</span>
+              <span class="ar">موقع لاستكشاف الفضاء لتصفح صورة اليوم الفلكية، عرض صور مركبة المريخ، تتبع الأجسام القريبة من الأرض، واستكشاف صور EPIC الحية للأرض من الفضاء.</span>
+            </p>
+          </div>
+          <div class="d-tags"><span>NASA Open API</span><span>JavaScript</span><span>Web Development</span></div>
+          <div class="d-links">
+            <a class="gh-link" href="https://github.com/nadd5/NASAExp" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.38 6.84 9.74.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.32.1-2.75 0 0 .84-.28 2.75 1.05a9.29 9.29 0 015 0c1.9-1.33 2.75-1.05 2.75-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.8-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+              <span class="en">GitHub</span><span class="ar">GitHub</span>
+            </a>
+            <p></p>
+            <a class="gh-link" href="https://www.linkedin.com/posts/ayat-salah-el-din-567858316_nasaspaceapps-innovation-spaceexploration-activity-7282229175048888320-0IsA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFA3Th8BNW1gHhb89llLn-bZBFt-JqKJ54E" target="_blank" rel="noopener">
+              
+              <span class="en">Linkedin Post and Demo</span><span class="ar">Linkedin Post and Demo</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section-head" style="margin-top:60px;">
+      <h2 style="font-size:1.4rem;"><span class="en">More builds</span><span class="ar">مشاريع إضافية</span></h2>
+    </div>
+    <div class="mini-projects">
+      <div class="mini-card">
+        <h4>Hospital Pharmacy Desktop App</h4>
+        <p style="margin-bottom: 12px;">
+          <span class="en">Developed a desktop application for managing drug inventory, shortages, and pharmacist records using MySQL.</span>
+          <span class="ar">تطوير تطبيق سطح مكتب لإدارة مخزون الأدوية، النواقص، وسجلات الصيادلة باستخدام MySQL.</span>
+        </p>
+        <div class="tag-row">
+          <span>MySQL Database</span><span>.Net Framework</span><span>C#</span>
+        </div>
+      </div>
+      
+      <div class="mini-card">
+        <h4>Smart Home Energy Tracker</h4>
+        <p style="margin-bottom: 12px;">
+          <span class="en">Built a mobile app that visualizes appliance usage, predicts energy consumption using machine learning, and provides energy-saving recommendations.</span>
+          <span class="ar">بناء تطبيق موبايل يعرض استهلاك الأجهزة، ويتنبأ باستهلاك الطاقة باستخدام تعلم الآلة، ويقدم نصائح لتوفير الطاقة.</span>
+        </p>
+        <div class="tag-row">
+          <span>Flutter</span><span>Python</span><span>Flask</span><span>Machine Learning</span>
+        </div>
+      </div>
+      
+      <div class="mini-card">
+        <h4>Smart Attendance System</h4>
+        <p style="margin-bottom: 12px;">
+          <span class="en">Developed a Dockerized full-stack attendance system with secure networking, persistent storage, and consistent deployment.</span>
+          <span class="ar">تطوير نظام حضور متكامل يعمل عبر Docker مع شبكة آمنة، تخزين دائم، ونشر مستقر.</span>
+        </p>
+        <div class="tag-row">
+          <span>React</span><span>NodeJs</span><span>ExpressJS</span><span>MongoDB</span><span>Docker</span><span>Docker Compose</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow"><span class="en">Contact</span><span class="ar">تواصل</span></div>
+      <h2><span class="en">Let's build something together</span><span class="ar">هيا نبني شيئاً معاً</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-photo">
+        <!-- SWAP IMAGE: images/contact.jpg -->
+        <img src="images/contact.jpg" alt="Ayat SalahEl-din">
+      </div>
+      <div class="contact-card">
+        <div class="contact-row">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.68 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0122 16.92z"/></svg></div>
+          <div><small><span class="en">Phone</span><span class="ar">الهاتف</span></small><a href="tel:+201278726607">+20 127 872 6607</a></div>
+        </div>
+        <div class="contact-row">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div>
+          <div><small><span class="en">Email</span><span class="ar">البريد الإلكتروني</span></small><a href="mailto:ayat.salah.eldin@gmail.com">ayat.salah.eldin@gmail.com</a></div>
+        </div>
+        <div class="contact-row">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><small><span class="en">Location</span><span class="ar">الموقع</span></small><span class="txt"><span class="en">Sidi Bishr, Alexandria, Egypt</span><span class="ar">سيدي بشر، الإسكندرية، مصر</span></span></div>
+        </div>
+
+        <div class="social-row">
+          <a class="icon-btn" href="https://www.linkedin.com/in/ayat-salah-el-din-567858316/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+          <a class="icon-btn" href="https://github.com/AyatSalahEl-din" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.38 6.84 9.74.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.32.1-2.75 0 0 .84-.28 2.75 1.05a9.29 9.29 0 015 0c1.9-1.33 2.75-1.05 2.75-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.8-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+          </a>
+        </div>
+
+        <form class="mini-form" id="contactForm">
+          <input type="text" id="cf-name" placeholder="Your name" data-en="Your name" data-ar="اسمك" required>
+          <input type="email" id="cf-email" placeholder="Your email" data-en="Your email" data-ar="بريدك الإلكتروني" required>
+          <textarea id="cf-msg" placeholder="Your message" data-en="Your message" data-ar="رسالتك" required></textarea>
+          <button type="submit" class="btn btn-primary" style="align-self:flex-start;">
+            <span class="en">Send message</span><span class="ar">إرسال الرسالة</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="social-row">
+    <a class="icon-btn" href="https://www.linkedin.com/in/ayat-salah-el-din-567858316/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+    </a>
+    <a class="icon-btn" href="https://github.com/AyatSalahEl-din" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.38 6.84 9.74.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.32.1-2.75 0 0 .84-.28 2.75 1.05a9.29 9.29 0 015 0c1.9-1.33 2.75-1.05 2.75-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.8-4.58 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+    </a>
+  </div>
+  <div>
+    <span class="en">© 2026 Ayat SalahEl-din. Built with care.</span>
+    <span class="ar">© 2026 آيات صلاح الدين. صُنع بعناية.</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
