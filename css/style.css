@@ -537,6 +537,7 @@ html[dir="rtl"] .card-thumb {
   }
   .card-thumb {
     width: 100%;
+    min-width: 0;
     height: 200px;
     border-right: none;
     border-bottom: 1px solid var(--line);
@@ -758,6 +759,8 @@ footer .social-row{ justify-content:center; margin-bottom: 16px; }
   .hero, .about-grid, .edu-card, .contact-grid, .project-feature{ grid-template-columns: 1fr; }
   .skills-grid, .services-grid, .projects-grid, .personal-grid, .mini-projects{ grid-template-columns: 1fr 1fr; }
   .hero-art{ order:-1; max-width: 340px; margin: 0 auto; }
+  .nav .container{ gap:10px; }
+  .nav-tools{ gap:8px; }
 }
 @media (max-width: 620px){
   .skills-grid, .services-grid, .projects-grid, .personal-grid, .mini-projects{ grid-template-columns: 1fr; }
@@ -765,6 +768,74 @@ footer .social-row{ justify-content:center; margin-bottom: 16px; }
   .hero{ padding-top: calc(var(--nav-h) + 40px); }
   .edu-body{ padding: 28px; }
   .contact-card, .project-feature{ padding: 26px; }
+  .container{ padding: 0 22px; }
+  .card-summary{ padding: 22px; }
+  .modal{ padding: 12px; }
+  .modal-carousel{ height: 280px; }
+  .modal-body{ padding: 24px; }
+}
+
+/* ---------------- small phones ---------------- */
+@media (max-width: 480px){
+  .container{ padding: 0 18px; }
+
+  .nav{ height: 66px; }
+  :root{ --nav-h: 66px; }
+  .brand{ font-size: 1rem; gap: 6px; }
+  .lang-btn{ padding: 6px 11px; font-size: .72rem; }
+  .icon-btn{ width: 36px; height: 36px; }
+  .icon-btn svg{ width: 16px; height: 16px; }
+  .nav-tools{ gap: 6px; }
+
+  .hero{ padding-top: calc(var(--nav-h) + 26px); padding-bottom: 60px; }
+  .hero h1{ font-size: 1.9rem; }
+  .hero p.lead{ font-size: .96rem; }
+  .hero-cta{ gap: 10px; }
+  .btn{ padding: 12px 20px; font-size: .88rem; }
+  .hero-meta{ gap: 16px; }
+  .hero-meta strong{ font-size: 1.25rem; }
+  .hero-art{ max-width: 280px; }
+  .chip-float{ padding: 9px 12px; font-size: .74rem; bottom: 12px; left: 12px; }
+  html[dir="rtl"] .chip-float{ left:auto; right:12px; }
+
+  .section{ padding: 48px 0; }
+  .section-head{ margin-bottom: 30px; }
+  .section-head h2{ font-size: 1.4rem; }
+  .section-head p{ font-size: .92rem; }
+
+  .about-photo{ aspect-ratio: 4/4; }
+  .edu-body{ padding: 20px; }
+  .edu-body h3{ font-size: 1.2rem; }
+
+  .skill-card{ padding: 20px; }
+  .personal-card{ padding: 16px; font-size: .82rem; }
+
+  .timeline{ padding-inline-start: 26px; }
+  .tl-item::before{ inset-inline-start: -26px; width:12px; height:12px; }
+  .tl-item h4{ font-size: 1.02rem; }
+
+  .service-body{ padding: 16px 18px 20px; }
+
+  .card-thumb{ height: 170px; }
+  .card-summary{ padding: 20px; }
+  .card-summary h3{ font-size: 1.15rem; }
+  .view-btn{ width: 100%; text-align: center; }
+
+  .modal{ padding: 8px; }
+  .modal-content{ max-height: 94vh; border-radius: 16px; }
+  .modal-carousel{ height: 220px; }
+  .modal-body{ padding: 18px; }
+  .modal-body h3{ font-size: 1.15rem; }
+  .close-modal{ width: 30px; height: 30px; font-size: 18px; top: 10px; right: 12px; }
+  html[dir="rtl"] .close-modal{ right:auto; left: 12px; }
+  .carousel-btn{ width: 32px; height: 32px; font-size: 14px; }
+  .prev-btn{ left: 8px; }
+  .next-btn{ right: 8px; }
+
+  .mini-card{ padding: 18px; }
+  .contact-card{ padding: 20px; gap: 16px; }
+  .contact-row{ gap: 10px; }
+  .contact-row .ico{ width: 38px; height: 38px; }
 }
 
 /* mobile menu drawer */
@@ -776,6 +847,7 @@ footer .social-row{ justify-content:center; margin-bottom: 16px; }
   display:none;
   flex-direction: column;
   gap: 4px;
+  overflow-y: auto;
 }
 .mobile-menu.open{ display:flex; }
 .mobile-menu a{
